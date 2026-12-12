@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./entry/src/main/resources/base/media/startIcon.png" alt="MiniDeck" width="100" height="100" />
+<img src="./startIcon.png" alt="MiniDeck" width="100" height="100" />
 
 # MiniDeck
 
